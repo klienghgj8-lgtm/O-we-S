@@ -56,7 +56,7 @@ lang="ar" dir="rtl">
 
     <header class="bg-blue-500 text-white py-1 px-3 shadow-1xl relative overflow-hidden">
 
-        </div> <img src="/photo /o.jpg" alt="" />
+        </div> <img src="o.jpg"
         <div class="container mx-auto text-center relative z-10">
             <h1 class="text-3xl md:text-4xl font-black mb-4"1>
             <p class="text-2xl md:text-2xl font-bold mb-4">المايسترو في العلوم</p>
@@ -619,5 +619,8 @@ lang="ar" dir="rtl">
 </body>
 </html><<audio id="correctSound" src="correct.mp3"></audio>
 <audio id="wrongSound" src="wrong.mp3"></audio>
-
-<script>
+</body><script>
+  if('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js');
+  }
+</script>
